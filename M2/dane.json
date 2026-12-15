@@ -1,0 +1,6 @@
+[
+  { "miejsce": "Kluszkowce", "data": "26.10", "poziom": "średni", "miejsca": 8, "zajete": 6 },
+  { "miejsce": "Szczawnica", "data": "02.11", "poziom": "łatwy", "miejsca": 4, "zajete": 3 },
+  { "miejsce": "Zakopane", "data": "09.11", "poziom": "trudny", "miejsca": 7, "zajete": 4 },
+  { "miejsce": "Białka Tatrzańska", "data": "16.11", "poziom": "średni", "miejsca": 5, "zajete": 5 }
+]
